@@ -1,0 +1,6 @@
+/local/
+/dist/
+__pycache__/
+*.pyc
+/auction-private/
+
